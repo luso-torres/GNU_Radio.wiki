@@ -9,4 +9,4 @@ The content is divided in:
 * 3 - Applications on AM modulation (DSB-SC and DSB-FC)
 * 4 - What is the Gibbs Effect and its effect on bandwidth.
 * 5 - Applications on PM/FM modulation (direct and indirect methods)
-* 6 - Intermediate functions such as demodulators, discriminators, envelope detectors and more
+* 6 - Intermediate modules such as demodulators, discriminators, envelope detectors and more
